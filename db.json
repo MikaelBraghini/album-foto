@@ -1,0 +1,11 @@
+{
+  "fotos": [
+    {
+      "id": 1,
+      "titulo_foto": "Exemplo Inicial",
+      "descricao_foto": "Esta é uma foto de exemplo carregada com o servidor.",
+      "data_foto": "2025-09-26T18:00:00Z",
+      "uri": "https://picsum.photos/200/300"
+    }
+  ]
+}
